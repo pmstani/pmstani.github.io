@@ -1353,3 +1353,18 @@
   category: "productivity"
   platforms: ["iOS", "iPadOS", "macOS"]
   keywords: ["meeting transcription", "meeting transcriber", "who said what", "speaker identification", "speaker diarization", "offline transcription app", "on-device speech to text", "transcribe voice memos", "interview transcription", "lecture transcription", "private meeting notes", "transcription no subscription"]
+
+- name: "Open Surf"
+  slug: "open-surf"
+  id: "6842958866"
+  icon: "opensurf.png"
+  tagline: "First-Person Surfing Simulator"
+  description: "Open Surf is a first-person surf simulation for iPhone and iPad, made for surfers, with no points, no timers and no coins. Every wave is computed, not animated: the swell travels over the real seabed of each spot and breaks where it really breaks. Three spots are free with every lesson, board and setting, and one purchase opens all 16."
+  features:
+    - "Real waves: refraction, shoaling and breaking solved over each spot's reef, point or sandbars, with sets and lulls, sections, close-outs and barrels that are never scripted"
+    - "16 of the world's great waves, from Uluwatu and Pipeline to Teahupo'o and Nazaré, built from satellite terrain and imagery, with the swell, wind, tide, hour and month you choose"
+    - "Eight boards on the published specs of real models, from soft-top to big-wave gun, and 11 lessons with a coach, from your first paddle to the tube, airs and tow-in"
+    - "Every wave is recorded: watch it again through your own eyes, or from the cliff, a pole cam, a drone or a water housing in the channel, then export the film and share it"
+  category: "entertainment"
+  platforms: ["iOS", "iPadOS"]
+  keywords: ["surfing simulator", "surf simulator", "surfing game", "surf game iphone", "surfing game ipad", "realistic surfing game", "first-person surfing", "wave simulation", "big wave surfing game", "longboard surfing game", "surf game no ads", "surf game controller support"]

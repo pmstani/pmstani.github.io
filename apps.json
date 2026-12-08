@@ -540,5 +540,11 @@
     "app_name": "Saidby: Meeting Transcriber",
     "app_description": "Private Meeting Transcriber: Who Said What",
     "image_url": "https://pstan.fr/img/apps/saidby.png"
+  },
+  {
+    "app_url": "https://apps.apple.com/app/6842958866",
+    "app_name": "Open Surf: Surfing Simulator",
+    "app_description": "First-Person Surfing Simulator",
+    "image_url": "https://pstan.fr/img/apps/opensurf.png"
   }
 ]
