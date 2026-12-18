@@ -1,13 +1,14 @@
 ---
 layout: post
-title: "10 Safari Extensions You've Probably Never Heard Of (But Should Install)"
-description: "Hidden gem Safari extensions for iPhone and Mac in 2026. Data viewers, site audits, auto-clickers, link extractors, website analyzers, and more."
+title: "9 Safari Extensions You've Probably Never Heard Of (But Should Install)"
+description: "Hidden gem Safari extensions for iPhone and Mac in 2026. Data viewers, site audits, link extractors, website analyzers, and more."
 date: 2026-02-05
+last_modified_at: 2026-12-18
 categories: [safari-extensions]
 tags: [safari, extensions, hidden-gems, underrated, tips]
 silo: safari-extensions
 pillar: safari-extensions
-related_apps: [universal-data-viewer, audit-plus-plus, auto-clicker, site-slurpr, link-gopher, is-it-down, copy-on-select, color-palette, food-scanner, redirect-map-for-safari]
+related_apps: [universal-data-viewer, audit-plus-plus, site-slurpr, link-gopher, is-it-down, copy-on-select, color-palette, food-scanner, redirect-map-for-safari]
 ---
 
 ## Beyond the Top 10 Lists
@@ -32,19 +33,7 @@ When you look at a website, you see the design. Under the surface, there is an e
 
 Read our deep dive on website analysis: [practical guide to on-page SEO analysis](/blog/developer-tools/practical-guide-on-page-seo-analysis/).
 
-## 3. Auto Clicker: Automating Repetitive Browser Actions
-
-Some web interfaces require clicking the same button dozens or hundreds of times. Acknowledging cookie banners on multiple pages. Clicking "Load More" repeatedly to access all results. Dismissing notification dialogs. Testing a web form submission. Clicking through a multi-page document one page at a time. These are tasks that should be automated but typically are not because building an Automator script or writing a JavaScript console command is more effort than the manual clicking.
-
-[Auto Clicker](/apps/auto-clicker/) automates repetitive clicking within Safari. Define a click target, set the interval, and the extension handles the repetition. This is a power-user tool that saves significant time in specific situations rather than something you use daily, but when you need it, nothing else substitutes.
-
-### Legitimate Use Cases
-
-- **Data collection.** Some web interfaces paginate results with no "Show All" option. Auto Clicker can advance through pages automatically.
-- **Form testing.** Web developers testing form submission flows can automate the repetitive click-through.
-- **Content loading.** Infinite scroll pages that require "Load More" clicks can be fully expanded without manual intervention.
-
-## 4. Site Slurpr: Downloading Entire Websites for Offline Use
+## 3. Site Slurpr: Downloading Entire Websites for Offline Use
 
 There are legitimate reasons to download an entire website: archiving a site before it shuts down, creating offline documentation for field use, preserving research material for citation, or building a local copy of reference documentation that you need to access without internet.
 
@@ -58,7 +47,7 @@ Read our detailed walkthrough: [how to download an entire website for offline re
 - **Site preservation.** The Internet Archive (Wayback Machine) captures snapshots, but a local copy gives you immediate, full access without depending on the Archive's availability.
 - **Research archiving.** Academic researchers can preserve the exact state of a website at the time it was cited, protecting against link rot (an estimated 25% of web links break within seven years according to a Harvard Law School study).
 
-## 5. Link Gopher: Extracting Every Link From a Page
+## 4. Link Gopher: Extracting Every Link From a Page
 
 Web pages contain far more links than are visible at a glance. Navigation menus, inline text links, footer links, sidebar links, image links, and embedded media links can easily total 200+ on a complex page. Manually finding, copying, and cataloging these links is tedious, and searching the page source is only marginally faster.
 
@@ -73,7 +62,7 @@ Read the email and link extraction guide: [how to extract emails and links from 
 - **SEO analysis.** Marketers can analyze the internal linking structure of competitor pages or their own content. See our [SEO analysis guide](/blog/developer-tools/practical-guide-on-page-seo-analysis/) for more on this.
 - **Competitive research.** Extract links from a competitor's resource page to identify the sources and tools they recommend.
 
-## 6. Is It Down: Checking Website Status Instantly
+## 5. Is It Down: Checking Website Status Instantly
 
 When a website fails to load, your first instinct is to wonder: is the site down, or is it my connection? The standard troubleshooting sequence — try a different browser, check your Wi-Fi, visit downdetector.com — takes a minute or two and interrupts whatever you were doing.
 
@@ -81,7 +70,7 @@ When a website fails to load, your first instinct is to wonder: is the site down
 
 Read the full guide: [how to check if a website is down and find cached versions](/blog/safari-extensions/how-to-check-if-a-website-is-down-and-find-cached-versions/).
 
-## 7. Copy on Select: Clipboard Automation for Researchers
+## 6. Copy on Select: Clipboard Automation for Researchers
 
 The standard copy workflow is two steps: select text, then press Cmd+C. It has been two steps since the 1980s, and no one questions it. But for research-heavy work where you are extracting dozens of text fragments from a web page — quotes for a paper, data points for a spreadsheet, URLs for a link collection — the second step adds up.
 
@@ -89,7 +78,7 @@ The standard copy workflow is two steps: select text, then press Cmd+C. It has b
 
 The learning curve is approximately zero. You are already selecting text; the extension simply automates the copy step that follows. The time savings per copy are small (about one second), but at 50-100 copies per research session, the aggregate savings are meaningful.
 
-## 8. Color Palette: Extracting Colors From Any Website
+## 7. Color Palette: Extracting Colors From Any Website
 
 Designers, developers, and brand managers regularly need to identify the exact colors used on a website. The DevTools color picker works but requires opening the inspector, navigating the DOM, and clicking on specific elements. For quick color identification — "What exact shade of blue is that header?" — the overhead is disproportionate.
 
@@ -97,7 +86,7 @@ Designers, developers, and brand managers regularly need to identify the exact c
 
 For designers creating work that needs to match an existing brand, this extension saves the back-and-forth of requesting brand guidelines, waiting for a response, and hoping the colors are accurately specified. Visit the client's website, extract the palette, and start designing.
 
-## 9. Food Scanner for Safari: Checking Nutrition Without an App Switch
+## 8. Food Scanner for Safari: Checking Nutrition Without an App Switch
 
 Health-conscious consumers spend significant time researching food products online — reading ingredient lists, comparing nutritional values, and checking for allergens. This information is typically scattered across brand websites, grocery delivery platforms, and nutrition databases, requiring manual comparison and mental math.
 
@@ -107,7 +96,7 @@ For users with dietary restrictions — managing diabetes, counting macros, trac
 
 Read about food and health scanning: [best privacy and security apps for iPhone and Mac](/blog/digital-privacy-security/best-privacy-security-apps-iphone-mac/).
 
-## 10. Auto Refresh: Keeping Pages Current Without Manual Reloading
+## 9. Auto Refresh: Keeping Pages Current Without Manual Reloading
 
 Some web pages need to stay current: stock tickers, sports scores, auction listings, job boards, inventory availability pages, and monitoring dashboards. The browser does not refresh pages automatically (for good reason — it would waste bandwidth on the 99% of pages that do not need it). But for the 1% of pages that do need real-time updates, manual refreshing is tedious.
 

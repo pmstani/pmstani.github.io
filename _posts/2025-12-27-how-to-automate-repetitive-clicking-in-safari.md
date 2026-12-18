@@ -7,9 +7,8 @@ categories: [safari-extensions]
 tags: [automation, clicking, repetitive-tasks, safari]
 silo: safari-extensions
 pillar: safari-extensions
-related_apps: [auto-clicker]
 noindex: true
-last_modified_at: 2026-09-02
+last_modified_at: 2026-12-18
 
 ---
 
@@ -45,15 +44,13 @@ Auto-clicker extensions dispatch these events through JavaScript, targeting spec
 
 ## Setting Up Auto-Clicking in Safari
 
-[Auto Clicker for Safari](/apps/auto-clicker/) provides configurable auto-clicking capabilities directly within Safari, supporting interval-based, sequential, and element-targeted clicking patterns.
-
-{% include blog-cta.html app_slug="auto-clicker" %}
+Auto-clicker extensions, available from the App Store, add configurable auto-clicking directly within Safari. Look for one that supports interval-based, sequential, and element-targeted clicking patterns.
 
 ### Installation
 
 **On Mac:**
 
-1. Install Auto Clicker from the Mac App Store.
+1. Install an auto-clicker extension from the Mac App Store.
 2. Open **Safari > Settings > Extensions** and enable the extension.
 3. Configure website access based on which sites you need automation on. "Ask" mode is recommended so the extension only activates on sites you explicitly authorize.
 

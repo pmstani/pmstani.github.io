@@ -513,21 +513,6 @@
   platforms: ["macOS"]
   keywords: ["PDF compressor", "reduce PDF size", "file compression", "ThinPDF", "document tools"]
 
-- name: "Auto Clicker"
-  slug: "auto-clicker"
-  id: "6745729726"
-  icon: "autoclicker.png"
-  tagline: "Automate Mouse Clicks"
-  description: "Auto Clicker is a Safari extension that automates repetitive clicking tasks on web pages. Set custom click intervals, target specific elements, and automate form filling or testing workflows directly in your browser."
-  features:
-    - "Automated clicking at custom intervals"
-    - "Target specific page elements"
-    - "Configurable click speed and patterns"
-    - "Start/stop with keyboard shortcuts"
-  category: "safari-extensions"
-  platforms: ["macOS"]
-  keywords: ["auto clicker", "click automation", "Safari extension", "automation tool", "mouse clicker"]
-
 - name: "Sticky Notes for Safari"
   slug: "sticky-notes"
   id: "6745818454"
@@ -662,21 +647,6 @@
   category: "productivity"
   platforms: ["macOS"]
   keywords: ["plain text", "clipboard", "paste formatting", "strip formatting", "text tools"]
-
-- name: "Ultra Wide for Insta"
-  slug: "ultra-wide-insta"
-  id: "6753070777"
-  icon: "ultrawide.png"
-  tagline: "Shoot Cinematic Videos"
-  description: "Ultra Wide for Insta captures cinematic videos for Instagram posts, reels, and stories with a Hollywood-style ultra-wide format. Create professional-looking content with widescreen aspect ratios directly from your iPhone."
-  features:
-    - "Cinematic ultra-wide video recording"
-    - "Optimized for Instagram posts, reels, and stories"
-    - "Hollywood-style ultra-wide format"
-    - "Direct share to Instagram and social media"
-  category: "entertainment"
-  platforms: ["iOS"]
-  keywords: ["ultra wide video", "Instagram video", "cinematic video", "video recording", "social media"]
 
 - name: "Copy On Select"
   slug: "copy-on-select"
@@ -1052,21 +1022,6 @@
   category: "utilities"
   platforms: ["iOS"]
   keywords: ["equipment tracker", "asset management", "inventory", "barcode scanning", "maintenance tracker"]
-
-- name: "Sidebar for Instagram"
-  slug: "sidebar-for-instagram"
-  id: "6758384372"
-  icon: "sidebar.png"
-  tagline: "Instagram in your Menu Bar"
-  description: "Sidebar for Instagram brings Instagram to your Mac as a sleek floating panel in the menu bar for feed and messages without opening a browser. Browse your feed, view stories, and interact with posts natively on macOS."
-  features:
-    - "Floating menu bar panel"
-    - "Browse feed and messages"
-    - "No browser tab required"
-    - "Native macOS look and feel"
-  category: "entertainment"
-  platforms: ["macOS"]
-  keywords: ["Instagram", "social media", "macOS sidebar", "desktop Instagram", "menu bar app"]
 
 - name: "Allow Copy for Safari"
   slug: "allow-copy"
