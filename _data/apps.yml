@@ -1323,3 +1323,18 @@
   category: "entertainment"
   platforms: ["iOS", "iPadOS"]
   keywords: ["surfing simulator", "surf simulator", "surfing game", "surf game iphone", "surfing game ipad", "realistic surfing game", "first-person surfing", "wave simulation", "big wave surfing game", "longboard surfing game", "surf game no ads", "surf game controller support"]
+
+- name: "Strip Happens"
+  slug: "strip-happens"
+  id: "6850749474"
+  icon: "striphappens.png"
+  tagline: "Funny Stickman Story Adventure"
+  description: "Strip Happens is a puzzle game, a comedy and a love story for iPhone and iPad, set inside a newspaper comic strip. Something terrible happens to Pip in panel four every single day, so today Pip climbs out. Slide the panels to build a way through, stand on the words you say, win back the colors and walk off the page into 3D. The first pages are free, and one purchase opens the rest."
+  features:
+    - "Over 100 comic strip puzzles where the page is the place: slide the panels to build a way through, fall out of one strip into another, and walk along the top of the frames"
+    - "Words are objects, and colors change the rules: SORRY is heavy enough to stand on, MAYBE floats, red brings back explosions, yellow brings light and blue brings rain"
+    - "33 pop-up puzzles in 3D on the desk where the strip is drawn, a new strip every day, chases, side quests and three endings"
+    - "Three difficulty levels, hints that say as much or as little as you want, calm mode, bigger text and left-handed controls, with no ads, no account and no internet needed to play"
+  category: "entertainment"
+  platforms: ["iOS", "iPadOS"]
+  keywords: ["comic puzzle game", "comic strip game", "stickman puzzle game", "stickman adventure game", "funny puzzle game", "story puzzle game", "puzzle platformer iphone", "narrative puzzle game", "love story game", "offline puzzle game", "puzzle game no ads", "indie puzzle game ipad"]
